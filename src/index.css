@@ -8,65 +8,44 @@ html, body {
   width: 100%;
 }
 body{
-    background-color: rgba(0, 0, 0, 0.966);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(26, 26, 26);
     color: white;
-    font-family: monospace;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    perspective: 1000px;
 }
-.maindiv{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 60px;
-}
-.card{
-    width: 60%;
-    height: 60vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 20px;
-    background:linear-gradient(to bottom right , #002fff,#06229f,rgb(0, 12, 91),rgb(0, 23, 73));
-    padding: 20px;
-    border-radius: 20px;
-    transition: all 0.3s ease-in-out;
-    cursor: pointer;
-}
-.card:hover{
-    border-radius: 30px;
-    border: 4px solid #ffffff5e;
-    transform: scale(1.1);
-}
-img{
-    width: 250px;
-    height: 250px;
-    border-radius: 50%;
-    border: 10px solid #0088ffd7;
-    object-fit: cover;
-    transition: all 0.3s ease-in-out;
-}
-.card:hover img{
-    border-radius: 20px;
-    transform: scale(1.1);
-        border: 4px solid #ffffff5e;
-
+div{
+    width: 98%;
+    height: 96vh;
+    border-radius: 10px;
+   background: linear-gradient(to top left,#020024 0%, #090979 35%, #00d4ff 100%);
+   display: flex;
+   justify-content: center;
+   align-items: center;
 }
 h1{
-    font-style: italic;
-    font-size: auto;
-}
-p{
-    font-size: 70px;
-    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    font-style: italic;
-}
-span{
     color: transparent;
-    background: linear-gradient(to bottom right , #726dff,#1ef4ff,#006eff,#11016952);
+    background: linear-gradient(to top right,#020024 0%, #090979 35%, #00d4ff,white);
+    font-family: cursive;
+    font-size: 130px;
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
-    padding-right: 15px;
+    text-fill-color: transparent;
+    padding: 20px;
+    background-size: 600% auto;
+    cursor: none;
+    animation: textShine 2.5s ease-in-out infinite alternate;
+}
+
+@keyframes textShine {
+    0% {
+        background-position: 0% 100%;
+        transform: scale(0.95);
+    }
+    100% {
+        background-position: 100% 0%;
+        transform: scale(1);
+    }
 }
